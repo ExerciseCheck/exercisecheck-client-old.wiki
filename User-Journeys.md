@@ -20,7 +20,7 @@
 **User Journey 3: Clinician reviewing exercise in clinic** (server side)
 1. Clinician logs into anchor
 2. Goes to View Exercise page and selects a user email.
-3. Sees a list of active exercises and chooses one [M]
-4. Maybe a short click can open a pan with grid comparison? [M]
-5. How should our grid comparison ideally look like? Could be bar chart too for the MVP [M]
-6. Views a stage based UI with match score for each
+3. Sees a list of active exercises as [`Squat`, `View Details (Link)`] [M]
+4. Maybe a click on the row can open a pane with grid comparison at the bottom? [M]
+5. How should our grid comparison ideally look like? Could be bar chart too for the MVP, each bar showing overall match score for that run? [M]
+6. Clicking View Details shows more details on each exercise (Later, not MVP)
